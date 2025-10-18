@@ -1,0 +1,166 @@
+<!--
+  Professional & Simple Website Template
+  - Services: LinkedIn Setup, CV Setup, Consultation
+  - Replace the placeholders (logo, email, phone, social links) with your information.
+  - Save this file as `index.html` and open in a browser. No build step required.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Professional Services — LinkedIn · CV · Consultation</title>
+  <meta name="description" content="Professional LinkedIn setup, CV setup and career consultation services." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f62fe;
+      --card:#f8fafc;
+      --radius:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#0f172a; background:var(--bg); -webkit-font-smoothing:antialiased}
+    .container{max-width:var(--maxw); margin:0 auto; padding:28px}
+
+    header{display:flex; align-items:center; justify-content:space-between; gap:20px; padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:10px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:30px 0}
+    .hero h1{font-size:28px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted);line-height:1.6}
+    .cta{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 6px 20px rgba(15,23,42,0.04)}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+    .service h3{margin:0 0 8px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    .contact{display:flex;gap:24px;margin-top:28px;align-items:flex-start}
+    .contact .info{min-width:240px}
+    .contact .info h4{margin:0 0 8px}
+    .contact .info p{margin:4px 0;color:var(--muted)}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:14px}
+    textarea{min-height:120px;resize:vertical}
+    button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:#fff;font-weight:600}
+
+    footer{border-top:1px solid #eef2f6;margin-top:40px;padding:22px 0;color:var(--muted);font-size:14px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:1fr;}
+      .contact{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">LOGO</div>
+        <div>
+          <div style="font-weight:700">Your Name / Company</div>
+          <div style="font-size:13px;color:var(--muted)">LinkedIn · CV · Consultation</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Professional LinkedIn, CV & Career Consultation</h1>
+          <p>Polish your LinkedIn profile, build a CV that gets interviews, and receive one-on-one consultation tailored to your career goals. Simple, practical, and results-focused services for professionals and job-seekers.</p>
+          <a class="cta" href="#contact">Get in touch</a>
+
+          <div class="card" style="margin-top:20px">
+            <strong>Quick facts</strong>
+            <div style="margin-top:8px;color:var(--muted);font-size:14px">One-off services · Remote delivery · Confidential</div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin-top:0">Pricing (example)</h3>
+          <ul style="padding-left:18px;margin:8px 0;color:var(--muted)">
+            <li>LinkedIn Profile Setup — 150 USD</li>
+            <li>CV / Resume Setup — 100 USD</li>
+            <li>Consultation (60 min) — 75 USD</li>
+          </ul>
+          <p style="font-size:13px;color:var(--muted);margin-top:8px">Prices are examples — adjust to your market.</p>
+        </aside>
+      </section>
+
+      <section id="services">
+        <h2 style="margin-top:26px">Services</h2>
+        <p style="color:var(--muted);margin-top:8px">Three core services to improve your professional presence.</p>
+
+        <div class="services">
+          <div class="card service">
+            <h3>LinkedIn Setup</h3>
+            <p>Complete LinkedIn profile overhaul: headline, summary, experience, skills, and optimization for recruiter searches. Includes 1 round of revision.</p>
+          </div>
+
+          <div class="card service">
+            <h3>CV / Resume Setup</h3>
+            <p>Modern CV design and content rewrite tailored to the roles you seek. ATS-friendly formatting and a concise cover note template.</p>
+          </div>
+
+          <div class="card service">
+            <h3>Consultation</h3>
+            <p>Career coaching session focused on job search strategy, interview prep, and personal branding. Actionable next steps and follow-up notes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:28px">
+        <h2>Contact</h2>
+        <div class="contact">
+          <div class="info card">
+            <h4>Contact details</h4>
+            <p style="margin:6px 0"><strong>Email:</strong> <a href="mailto:email@example.com">email@example.com</a></p>
+            <p style="margin:6px 0"><strong>Phone:</strong> <a href="tel:+966500000000">+966 50 000 0000</a></p>
+            <p style="margin:6px 0;color:var(--muted)">Available: Sun–Thu • Responses within 24–48 hours</p>
+          </div>
+
+          <div class="card" style="flex:1">
+            <h4 style="margin-top:0">Send a message</h4>
+            <!--
+              NOTE: This form does not send mail on its own.
+              Option A: Replace `action` with your form handler endpoint (e.g. Formspree, Getform, etc.).
+              Option B: Change form to use `mailto:` but behavior varies by client.
+            -->
+            <form action="https://example.com/form-handler" method="POST">
+              <input name="name" type="text" placeholder="Your name" required />
+              <input name="email" type="email" placeholder="Your email" required />
+              <input name="subject" type="text" placeholder="Subject (optional)" />
+              <textarea name="message" placeholder="Write your message" required></textarea>
+              <div style="display:flex;gap:10px;align-items:center">
+                <button type="submit">Send message</button>
+                <div style="color:var(--muted);font-size:13px">Prefer email? <a href="mailto:email@example.com">email@example.com</a></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>© <strong>Your Name / Company</strong> • All rights reserved</div>
+        <div style="color:var(--muted);font-size:13px">Designed for clarity — replace logo & contact info in the header.</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
